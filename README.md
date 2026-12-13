@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://karakaptan7.github.io">Portfolio</a> ·
   <a href="https://linkedin.com/in/emrekarakaptan">LinkedIn</a> ·
-  <a href="https://twitter.com/karakaptan7">Twitter</a> ·
+  <a href="https://x.com/karakaptan7">X</a> ·
   <a href="https://instagram.com/karakaptan">Instagram</a> ·
   <a href="mailto:emrekarakaptan@msn.com">Email</a>
 </p>
