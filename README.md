@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
+</picture>
+
 <h1 align="center">Hi, I'm Emre</h1>
 <h3 align="center">Full-stack, mobile and game developer from Ankara</h3>
 
@@ -35,8 +40,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=karakaptan7&theme=transparent&hide_border=true" alt="GitHub streak" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/pacman-contribution-graph-dark.svg" />
-  <img src="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
-</picture>
