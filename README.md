@@ -40,3 +40,7 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=karakaptan7&theme=transparent&hide_border=true" alt="GitHub streak" />
 </p>
+
+<p align="center">
+  <img src="assets/languages.svg" alt="Languages in my repositories" />
+</p>
