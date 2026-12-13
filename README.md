@@ -37,6 +37,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/karakaptan7/karakaptan7/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
 </picture>
