@@ -22,6 +22,12 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: pacman
 
+      # the action has no wall color option, so recolor the wall rects (ids wh-* / wv-*)
+      - name: paint the maze walls blue
+        run: |
+          sed -i -E 's/(<rect id="w[hv]-[^>]*fill=")#[0-9a-fA-F]{6}"/\1#2121de"/g' dist/*.svg
+          grep -q 'fill="#2121de"' dist/pacman-contribution-graph.svg
+
       - name: push svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
